@@ -1,0 +1,183 @@
+{
+  "app": {
+    "tagline": "Report and track urban issues in your city"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "map": "Map",
+    "users": "Users",
+    "roles": "Roles",
+    "profile": "Profile",
+    "logout": "Sign out"
+  },
+  "common": {
+    "loading": "Loading...",
+    "notFound": "Page not found",
+    "backHome": "Back to home",
+    "empty": "Nothing to show yet",
+    "save": "Save"
+  },
+  "auth": {
+    "email": "Email",
+    "password": "Password",
+    "displayName": "Display name",
+    "dateOfBirth": "Date of birth",
+    "phone": "Phone",
+    "confirmPassword": "Confirm password",
+    "acceptTerms": "I accept the terms of use",
+    "acceptPrivacy": "I accept the privacy policy",
+    "login": {
+      "title": "Sign in",
+      "submit": "Sign in",
+      "createAccount": "Create an account",
+      "resend": "Resend confirmation email"
+    },
+    "register": {
+      "title": "Create your account",
+      "submit": "Create account",
+      "haveAccount": "Already have an account? Sign in",
+      "successTitle": "Check your inbox",
+      "successText": "We sent a confirmation link to {{email}}. Confirm your email to sign in.",
+      "goToLogin": "Go to sign in"
+    },
+    "confirm": {
+      "title": "Email confirmation",
+      "success": "Your email has been confirmed. You can sign in now."
+    },
+    "resend": {
+      "title": "Resend confirmation",
+      "description": "Enter your email and we will send you a new confirmation link.",
+      "submit": "Send link",
+      "sent": "If the account exists and is not confirmed yet, a new link is on its way.",
+      "back": "Back to sign in"
+    }
+  },
+  "dashboard": {
+    "welcome": "Welcome, {{name}}",
+    "subtitle": "Here is an overview of your workspace.",
+    "memberHint": "Use the map to search places and plan routes across your city.",
+    "registrations": "Registrations per month",
+    "total": "Total users",
+    "active": "Active",
+    "inactive": "Inactive",
+    "unconfirmed": "Unconfirmed"
+  },
+  "users": {
+    "title": "Users",
+    "name": "Name",
+    "roles": "Roles",
+    "status": "Status",
+    "createdAt": "Created",
+    "unconfirmed": "Unconfirmed",
+    "active": "Active",
+    "inactive": "Inactive",
+    "activate": "Activate",
+    "deactivate": "Deactivate"
+  },
+  "roles": {
+    "title": "Roles and permissions",
+    "locked": "Locked",
+    "saved": "Permissions updated"
+  },
+  "profile": {
+    "title": "My profile",
+    "pictureUrl": "Profile picture URL",
+    "hasAddress": "I want to add an address",
+    "saved": "Profile updated"
+  },
+  "address": {
+    "postalCode": "Postal code",
+    "lookup": "Look up",
+    "street": "Street",
+    "number": "Number",
+    "complement": "Complement",
+    "neighborhood": "Neighborhood",
+    "state": "State",
+    "city": "City",
+    "country": "Country",
+    "select": "Select"
+  },
+  "map": {
+    "title": "City map",
+    "searchPlaceholder": "Search for a place",
+    "search": "Search",
+    "origin": "Origin",
+    "destination": "Destination",
+    "clickHint": "Click on the map to set the origin first, then the destination.",
+    "mode": "Transport mode",
+    "modes": {
+      "Car": "Car",
+      "Motorcycle": "Motorcycle",
+      "PublicTransit": "Public transit (unavailable)"
+    },
+    "calculate": "Calculate route",
+    "clear": "Clear",
+    "distance": "Distance",
+    "duration": "Duration",
+    "noResults": "No places found"
+  },
+  "errors": {
+    "unknown": "Something went wrong. Please try again.",
+    "network_error": "Could not reach the server. Check your connection.",
+    "account_locked": "Too many failed attempts. Your account is temporarily locked.",
+    "bad_request": "The request is invalid.",
+    "cannot_deactivate_self": "You cannot deactivate your own account.",
+    "email_already_registered": "This email is already registered.",
+    "email_not_confirmed": "Please confirm your email before signing in.",
+    "geocoding_provider_unavailable": "The place search service is unavailable right now.",
+    "internal_error": "An unexpected error occurred.",
+    "invalid_confirmation_token": "The confirmation link is invalid or has expired.",
+    "invalid_credentials": "Invalid email or password.",
+    "invalid_email": "Enter a valid email address.",
+    "invalid_format": "The format is invalid.",
+    "invalid_postal_code": "Enter a valid postal code.",
+    "invalid_request": "The request is invalid.",
+    "locality_provider_unavailable": "The locality service is unavailable right now.",
+    "method_not_allowed": "This action is not allowed.",
+    "must_accept": "You must accept to continue.",
+    "not_found": "The requested item was not found.",
+    "out_of_range": "The value is out of range.",
+    "password_requires_digit": "The password needs a digit.",
+    "password_requires_lower": "The password needs a lowercase letter.",
+    "password_requires_symbol": "The password needs a symbol.",
+    "password_requires_upper": "The password needs an uppercase letter.",
+    "password_too_short": "The password is too short.",
+    "place_not_found": "No place found at this location.",
+    "postal_code_not_found": "Postal code not found.",
+    "postal_code_provider_unavailable": "The postal code service is unavailable right now.",
+    "role_locked": "This role cannot be changed.",
+    "role_not_found": "Role not found.",
+    "routing_provider_not_configured": "Routing is not configured.",
+    "routing_provider_unavailable": "The routing service is unavailable right now.",
+    "service_unavailable": "The service is unavailable right now.",
+    "session_invalid": "Your session is no longer valid. Please sign in again.",
+    "too_long": "The value is too long.",
+    "too_many_requests": "Too many requests. Try again in {{seconds}} seconds.",
+    "too_short": "The value is too short.",
+    "transport_mode_unsupported": "This transport mode is not supported yet.",
+    "unauthorized": "You need to sign in to continue.",
+    "unknown_permission": "Unknown permission.",
+    "unprocessable_entity": "The request could not be processed.",
+    "unsupported_media_type": "Unsupported media type.",
+    "user_inactive": "This account is inactive.",
+    "user_not_found": "User not found.",
+    "validation_failed": "Please review the highlighted fields."
+  },
+  "validation": {
+    "required": "This field is required.",
+    "invalid_email": "Enter a valid email address.",
+    "invalid_format": "The format is invalid.",
+    "too_long": "The value is too long.",
+    "too_short": "The value is too short.",
+    "out_of_range": "The value is out of range.",
+    "password_too_short": "Use at least 8 characters.",
+    "password_requires_upper": "Add an uppercase letter.",
+    "password_requires_lower": "Add a lowercase letter.",
+    "password_requires_digit": "Add a digit.",
+    "password_requires_symbol": "Add a symbol.",
+    "must_accept": "You must accept to continue.",
+    "unknown_permission": "Unknown permission.",
+    "password_mismatch": "The passwords do not match.",
+    "email_already_registered": "This email is already registered."
+  }
+}

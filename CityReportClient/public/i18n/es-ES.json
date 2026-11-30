@@ -1,0 +1,183 @@
+{
+  "app": {
+    "tagline": "Registra y sigue incidencias urbanas en tu ciudad"
+  },
+  "nav": {
+    "dashboard": "Panel",
+    "map": "Mapa",
+    "users": "Usuarios",
+    "roles": "Roles",
+    "profile": "Perfil",
+    "logout": "Salir"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "notFound": "Página no encontrada",
+    "backHome": "Volver al inicio",
+    "empty": "Aún no hay nada que mostrar",
+    "save": "Guardar"
+  },
+  "auth": {
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "displayName": "Nombre visible",
+    "dateOfBirth": "Fecha de nacimiento",
+    "phone": "Teléfono",
+    "confirmPassword": "Confirmar contraseña",
+    "acceptTerms": "Acepto los términos de uso",
+    "acceptPrivacy": "Acepto la política de privacidad",
+    "login": {
+      "title": "Iniciar sesión",
+      "submit": "Entrar",
+      "createAccount": "Crear una cuenta",
+      "resend": "Reenviar correo de confirmación"
+    },
+    "register": {
+      "title": "Crea tu cuenta",
+      "submit": "Crear cuenta",
+      "haveAccount": "¿Ya tienes cuenta? Inicia sesión",
+      "successTitle": "Revisa tu bandeja de entrada",
+      "successText": "Enviamos un enlace de confirmación a {{email}}. Confirma tu correo para iniciar sesión.",
+      "goToLogin": "Ir a iniciar sesión"
+    },
+    "confirm": {
+      "title": "Confirmación de correo",
+      "success": "Tu correo fue confirmado. Ya puedes iniciar sesión."
+    },
+    "resend": {
+      "title": "Reenviar confirmación",
+      "description": "Ingresa tu correo y te enviaremos un nuevo enlace de confirmación.",
+      "submit": "Enviar enlace",
+      "sent": "Si la cuenta existe y aún no está confirmada, un nuevo enlace va en camino.",
+      "back": "Volver a iniciar sesión"
+    }
+  },
+  "dashboard": {
+    "welcome": "Bienvenido, {{name}}",
+    "subtitle": "Este es un resumen de tu espacio de trabajo.",
+    "memberHint": "Usa el mapa para buscar lugares y planificar rutas por tu ciudad.",
+    "registrations": "Registros por mes",
+    "total": "Total de usuarios",
+    "active": "Activos",
+    "inactive": "Inactivos",
+    "unconfirmed": "Sin confirmar"
+  },
+  "users": {
+    "title": "Usuarios",
+    "name": "Nombre",
+    "roles": "Roles",
+    "status": "Estado",
+    "createdAt": "Creado",
+    "unconfirmed": "Sin confirmar",
+    "active": "Activo",
+    "inactive": "Inactivo",
+    "activate": "Activar",
+    "deactivate": "Desactivar"
+  },
+  "roles": {
+    "title": "Roles y permisos",
+    "locked": "Bloqueado",
+    "saved": "Permisos actualizados"
+  },
+  "profile": {
+    "title": "Mi perfil",
+    "pictureUrl": "URL de la foto de perfil",
+    "hasAddress": "Quiero agregar una dirección",
+    "saved": "Perfil actualizado"
+  },
+  "address": {
+    "postalCode": "Código postal",
+    "lookup": "Buscar",
+    "street": "Calle",
+    "number": "Número",
+    "complement": "Complemento",
+    "neighborhood": "Barrio",
+    "state": "Estado",
+    "city": "Ciudad",
+    "country": "País",
+    "select": "Selecciona"
+  },
+  "map": {
+    "title": "Mapa de la ciudad",
+    "searchPlaceholder": "Buscar un lugar",
+    "search": "Buscar",
+    "origin": "Origen",
+    "destination": "Destino",
+    "clickHint": "Haz clic en el mapa para definir primero el origen y luego el destino.",
+    "mode": "Medio de transporte",
+    "modes": {
+      "Car": "Coche",
+      "Motorcycle": "Moto",
+      "PublicTransit": "Transporte público (no disponible)"
+    },
+    "calculate": "Calcular ruta",
+    "clear": "Limpiar",
+    "distance": "Distancia",
+    "duration": "Duración",
+    "noResults": "No se encontraron lugares"
+  },
+  "errors": {
+    "unknown": "Algo salió mal. Inténtalo de nuevo.",
+    "network_error": "No se pudo contactar con el servidor. Revisa tu conexión.",
+    "account_locked": "Demasiados intentos fallidos. Tu cuenta está bloqueada temporalmente.",
+    "bad_request": "La solicitud no es válida.",
+    "cannot_deactivate_self": "No puedes desactivar tu propia cuenta.",
+    "email_already_registered": "Este correo ya está registrado.",
+    "email_not_confirmed": "Confirma tu correo antes de iniciar sesión.",
+    "geocoding_provider_unavailable": "El servicio de búsqueda de lugares no está disponible ahora.",
+    "internal_error": "Ocurrió un error inesperado.",
+    "invalid_confirmation_token": "El enlace de confirmación no es válido o ha caducado.",
+    "invalid_credentials": "Correo o contraseña incorrectos.",
+    "invalid_email": "Ingresa un correo válido.",
+    "invalid_format": "El formato no es válido.",
+    "invalid_postal_code": "Ingresa un código postal válido.",
+    "invalid_request": "La solicitud no es válida.",
+    "locality_provider_unavailable": "El servicio de localidades no está disponible ahora.",
+    "method_not_allowed": "Esta acción no está permitida.",
+    "must_accept": "Debes aceptar para continuar.",
+    "not_found": "No se encontró el elemento solicitado.",
+    "out_of_range": "El valor está fuera de rango.",
+    "password_requires_digit": "La contraseña necesita un dígito.",
+    "password_requires_lower": "La contraseña necesita una minúscula.",
+    "password_requires_symbol": "La contraseña necesita un símbolo.",
+    "password_requires_upper": "La contraseña necesita una mayúscula.",
+    "password_too_short": "La contraseña es demasiado corta.",
+    "place_not_found": "No se encontró ningún lugar en este punto.",
+    "postal_code_not_found": "Código postal no encontrado.",
+    "postal_code_provider_unavailable": "El servicio de códigos postales no está disponible ahora.",
+    "role_locked": "Este rol no se puede modificar.",
+    "role_not_found": "Rol no encontrado.",
+    "routing_provider_not_configured": "El cálculo de rutas no está configurado.",
+    "routing_provider_unavailable": "El servicio de rutas no está disponible ahora.",
+    "service_unavailable": "El servicio no está disponible ahora.",
+    "session_invalid": "Tu sesión ya no es válida. Inicia sesión de nuevo.",
+    "too_long": "El valor es demasiado largo.",
+    "too_many_requests": "Demasiadas solicitudes. Inténtalo de nuevo en {{seconds}} segundos.",
+    "too_short": "El valor es demasiado corto.",
+    "transport_mode_unsupported": "Este medio de transporte aún no es compatible.",
+    "unauthorized": "Debes iniciar sesión para continuar.",
+    "unknown_permission": "Permiso desconocido.",
+    "unprocessable_entity": "No se pudo procesar la solicitud.",
+    "unsupported_media_type": "Tipo de medio no compatible.",
+    "user_inactive": "Esta cuenta está inactiva.",
+    "user_not_found": "Usuario no encontrado.",
+    "validation_failed": "Revisa los campos resaltados."
+  },
+  "validation": {
+    "required": "Este campo es obligatorio.",
+    "invalid_email": "Ingresa un correo válido.",
+    "invalid_format": "El formato no es válido.",
+    "too_long": "El valor es demasiado largo.",
+    "too_short": "El valor es demasiado corto.",
+    "out_of_range": "El valor está fuera de rango.",
+    "password_too_short": "Usa al menos 8 caracteres.",
+    "password_requires_upper": "Agrega una mayúscula.",
+    "password_requires_lower": "Agrega una minúscula.",
+    "password_requires_digit": "Agrega un dígito.",
+    "password_requires_symbol": "Agrega un símbolo.",
+    "must_accept": "Debes aceptar para continuar.",
+    "unknown_permission": "Permiso desconocido.",
+    "password_mismatch": "Las contraseñas no coinciden.",
+    "email_already_registered": "Este correo ya está registrado."
+  }
+}

@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CityReport.API/CityReport.API.csproj" />
+    <Project Path="src/CityReport.Application/CityReport.Application.csproj" />
+    <Project Path="src/CityReport.Domain/CityReport.Domain.csproj" />
+    <Project Path="src/CityReport.Infrastructure/CityReport.Infrastructure.csproj" />
+    <Project Path="src/CityReport.IoC/CityReport.IoC.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CityReport.UnitTests/CityReport.UnitTests.csproj" />
+    <Project Path="tests/CityReport.IntegrationTests/CityReport.IntegrationTests.csproj" />
+  </Folder>
+</Solution>
